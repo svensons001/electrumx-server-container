@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+rpc-auth.conf
+data/
+electrumx-data/
+*.crt
+*.key
+*.pem
