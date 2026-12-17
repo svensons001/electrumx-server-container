@@ -12,7 +12,7 @@ Source chain:
 2. Container build and published image: [lukechilds/docker-electrumx](https://github.com/lukechilds/docker-electrumx) / [Docker Hub image](https://hub.docker.com/r/lukechilds/electrumx). The upstream Dockerfile clones the ElectrumX source from [spesmilo/electrumx](https://github.com/spesmilo/electrumx).
 3. The upstream Docker-image repository and ElectrumX source identify their license as MIT. Their source and license notices are not copied into this repository; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-The launcher and documentation here are MIT-licensed to Sven Hotzkow. The third-party image and its contents remain governed by their respective upstream terms.
+The launcher and documentation here are licensed to Sven Hotzkow under the PolyForm Noncommercial License 1.0.0. The third-party image and its contents remain governed by their respective upstream terms.
 
 ## Requirements
 
@@ -44,4 +44,4 @@ The image digest can be overridden with `ELECTRUMX_IMAGE`; do so only after veri
 
 ## License
 
-This repository's original launcher and documentation are licensed under MIT; see [LICENSE](LICENSE). Upstream components retain their own attribution and licenses.
+This repository's original launcher and documentation are licensed under the PolyForm Noncommercial License 1.0.0; see [LICENSE](LICENSE). Upstream components retain their own attribution and licenses.
